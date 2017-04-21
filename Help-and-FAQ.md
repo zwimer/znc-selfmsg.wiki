@@ -10,7 +10,7 @@
 - [Usage](#usage)
   * [Usage example](#usage-example)
 - [Documentation](#documentation)
-  * [Builld Oxygen files](#build-doxygen-files)
+  * [Build Doxygen files](#build-doxygen-files)
 - [FAQs](#faqs)
   * [This doesn't work with other mods] TODO
 
@@ -21,7 +21,8 @@ This application is written for znc 1.6.4. Unfortunatly, the functions required 
 ## Requirements
 
 1. This module __requires__ znc 1.6.4. 
-2. To build the [documentation](#documentation) for this module, [Doxygen](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjl8PCJsLbTAhUM6iYKHQ0pATIQFgglMAA&url=http%3A%2F%2Fwww.doxygen.org%2F&usg=AFQjCNGA9Lo4ZIKrHHGjIDEkdj4xC96cGQ&sig2=Fymh2euoLN568tTGaPP2fQ) 1.8.3 is required.
+2. To build the [documentation](#documentation) for this module, [Doxygen](http://doxygen.org/) 1.8.3 is required.
+  - If you wish to see the documentation without using Doxygen, most of the documentation is build from the comments within SelfMsg.cpp
 3. For installation, it is _strongly recommended_ you have znc-buildmod (which you likely have if you built znc from source) unless you wish to compile and link this manually.
 
 ## Setup
@@ -51,3 +52,38 @@ If this fails because no modules folder exists in ~/.znc, simply create it first
 ```bash
 mkdir ~/.znc/modules
 ```
+
+## Usage
+
+To use this module you must first have znc load it. You can do this easily with the znc module [webadmin](http://wiki.znc.in/Webadmin), which is one of the default modules for znc and likely is already installed. You may also do this with the following command from your irc client:
+```
+/znc loadmod SelfMsg
+```
+For more information on how to do this, visit the [znc modules wiki](http://wiki.znc.in/Modules).
+
+### Usage example
+
+TODO
+
+## Documentation]
+
+For developers, additional documentation of this class, the helper classes used, and more is provided and can be build via Doxygen. If you do not have Doxygen, click [here](http://doxygen.org/) to get it
+
+### Build Doxygen files
+
+Once Doxygen is installed, to build the documentation, first change the current directory to the top level directory (containing the file: Doxyfile)
+```bash
+cd znc-selfmsg 
+```
+From there, simply run the following command
+```bash
+doxygen Doxyfile
+```
+
+## FAQs
+
+### This doesn't work with other mods
+
+TODO
+
+
