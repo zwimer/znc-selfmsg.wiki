@@ -82,6 +82,6 @@ doxygen Doxyfile
 
 ## FAQs
 
-### This doesnt work with other mods
+### This doesn't work with other mods
 
 TODO
