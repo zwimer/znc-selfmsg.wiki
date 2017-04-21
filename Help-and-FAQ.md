@@ -79,7 +79,7 @@ From there, simply run the following command
 doxygen Doxyfile
 ```
 
-## FAQs
+# FAQs
 
 ### This won't work with every mod. Why?
 
