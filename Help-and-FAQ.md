@@ -1,6 +1,4 @@
-# Help and FAQs
-
-## Table of Contents
+# Table of Contents
 
 - [Disclaimer](#disclaimer)
 - [Requirements](#requirements)
