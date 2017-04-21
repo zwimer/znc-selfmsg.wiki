@@ -12,7 +12,7 @@
 - [Documentation](#documentation)
   * [Build Doxygen files](#build-doxygen-files)
 - [FAQs](#faqs)
-  * [This doesn't work with other mods] (#this-doesnt-work-with-other-mods)
+  * [This doesnt work with other mods] (#this-doesnt-work-with-other-mods)
 
 ## Disclaimer
 
@@ -82,7 +82,6 @@ doxygen Doxyfile
 
 ## FAQs
 
-### This doesn't work with other mods
+### This doesnt work with other mods
 
 TODO
-
