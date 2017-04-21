@@ -34,17 +34,17 @@ Then git clone this repository
 git clone https://github.com/zwimer/znc-selfmsg
 ```
 
-Next cd into it and call znc-buildmod on selfmsg.cpp
+Next cd into it and call znc-buildmod on SelfMsg.cpp
 ```bash
 cd znc-selfmsg 
-znc-buildmod selfmsg.cpp
+znc-buildmod SelfMsg.cpp
 ```
 
 ### Installation 
 
 Relocate the .so file znc-buildmod created to znc's modules folder
 ```bash
-mv ./selfmsg.so ~/.znc/modules
+mv ./SelfMsg.so ~/.znc/modules
 ```
 
 If this fails because no modules folder exists in ~/.znc, simply create it first with
