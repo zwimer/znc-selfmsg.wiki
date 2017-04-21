@@ -1,6 +1,6 @@
 # Welcome to the znc-selfmsg wiki!
 
-Many irc clients that can connect to znc are not 'irc3.0 capable'. As such, they do not have the ability to recieve their own messages. This module fixes that issue, giving self-message capability to _all_ clients that connect to znc. For more info, please go to the [wiki](https://github.com/zwimer/znc-selfmsg/wiki)
+Many irc clients that can connect to znc are not 'irc3.0 capable'. As such, they do not have the ability to recieve their own messages. This module fixes that issue, giving self-message capability to _all_ clients that connect to znc. For more info, please go to the [wiki](https://github.com/zwimer/znc-selfmsg/wiki). For help with anything, more information on any topic, or FAQs, please go to our [Help and FAQ page](https://github.com/zwimer/znc-selfmsg/wiki/Help-and-FAQ).
 
 ## Disclaimer
 
