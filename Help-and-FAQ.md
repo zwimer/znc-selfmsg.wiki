@@ -64,7 +64,7 @@ For more information on how to do this, visit the [znc modules wiki](http://wiki
 
 TODO
 
-## Documentation]
+## Documentation
 
 For developers, additional documentation of this class, the helper classes used, and more is provided and can be build via Doxygen. If you do not have Doxygen, click [here](http://doxygen.org/) to get it
 
