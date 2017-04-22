@@ -75,8 +75,8 @@ void main() {
 }
 ```
 
-Once we had done this and have the user's nickname as a CNick, we can simply request the user's hostmask with the GetHostmask function as shown below
-```
+Once we had done this and have the user's nickname as a CNick, we can simply request the user's hostmask with the GetHostmask() member function as follows
+```c++
 // CNick myNick
 myNick->GetHostMask();
 ```
