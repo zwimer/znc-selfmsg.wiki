@@ -4,11 +4,11 @@ Many irc clients that can connect to znc are not 'irc3.0 capable'. As such, they
 
 ## Disclaimer
 
-This application is written for znc 1.6.4. Unfortunatly, the functions required for this to work for private channels do not yet exist. They will however be implemented in 1.7. Once 1.7 has been released and is stable, adding private message support should be trivial but unil then this will only work for public buffers.
+This application is written for znc 1.6.4. Unfortunatly, the functions required for this to work for private channels do not yet exist. They will however be implemented in 1.7. Once 1.7 has been released and is stable, adding private message support should be trivial but unil then this will only work for public buffers. If you wish to know how it will be changed once 1.7 is released or wish to do it yourself, click [here](https://github.com/zwimer/znc-selfmsg/wiki/Changes-for-Private-Channels) to visit that page of our wiki.
 
 ## Requirements
 
-This module requires znc 1.6.4. To build the [documentation](#documentation) for this module, Doxygen 1.8.3 is required. For installation, it is _strongly recommended_ you have znc-buildmod unless you wish to compile and link this manually.
+This module requires znc 1.6.4. Documentation is provided, however if you wish to build the [documentation](#documentation) for this module for yourself, Doxygen 1.8.3 is required. For installation, it is _strongly recommended_ you have znc-buildmod unless you wish to compile and link this manually.
 
 ## Installation Instructions
 
@@ -28,7 +28,7 @@ Finally, relocate the .so file znc-buildmod created to znc's modules folder
 mv ./selfmsg.so ~/.znc/modules
 ```
 
-If this fails because no modules folder exists in ~/.znc, simply create it with
+If this fails because no modules folder exists in ~/.znc, simply create it first with
 ```bash
 mkdir ~/.znc/modules
 ```
@@ -39,7 +39,7 @@ To use this module either load it with /LoadMod or via webadmin. After that it s
 
 ## Documentation
 
-Additional documentation to each component of self\_msg.cpp is provided via Doxygen. To generate this documentation, from the znc-selfmsg directory, run the following
+Additional documentation to each component of self\_msg.cpp is provided and can also be found [here](https://zwimer.github.io/znc-selfmsg/). This documentation was generated via Doxygen. If you wish to generate this documentation yourself, from the znc-selfmsg directory, run the following
 ```bash
 doxygen Doxyfile
 ```
