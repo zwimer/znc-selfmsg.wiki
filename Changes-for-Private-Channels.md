@@ -4,7 +4,7 @@ When a _stable_ version of ZNC 1.7 is released, the following information will b
 
 The following function will intercept private buffers being sent to the user
 ```c++
-EModRet OnPrivBufferStarting( CQuery & Query, CClient & Client) override;
+EModRet OnPrivBufferStarting( CQuery & Query, CClient & Client ) override;
 ```
 This function can be overridden to do something similar to what the overridden OnChanBufferStarting function (shown below) currently does
 ```c++
