@@ -13,7 +13,6 @@ This module requires znc 1.6.4. To build the [documentation](#documentation) for
 ## Installation Instructions
 
 First clone this repository
-Then git clone this repository
 ```bash
 git clone https://github.com/zwimer/znc-selfmsg
 ```
