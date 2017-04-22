@@ -3,7 +3,7 @@
 - [What does this module do?](#what-does-this-module-do)
 - [This won't work with some mods. Why?](#this-wont-work-with-every-mod-why)
 - [Some mods don't work with this. Why?](#some-mods-dont-work-with-this-why)
-- [What ZNC version do I need?](#what-znc-version do I need)
+- [What ZNC version do I need?](#what-znc-version-do-i-need)
 - [Why won't this work with private messages?](why-wont-this-work-with-private-messages)
 
 # FAQs
