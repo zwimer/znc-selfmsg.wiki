@@ -29,6 +29,7 @@ public:
 
     // Print m_i
     void PrintPrivate() { cout << m_i << endl; }
+
 private:
 
     // Imagine this is the CIRCNetwork* m_pNetwork;
