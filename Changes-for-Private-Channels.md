@@ -25,10 +25,7 @@ class Point {
 public:
 
     // Constructor
-    Point( void ) : m_i(0) {}
-
-    // Print m_i
-    void PrintPrivate() { cout << m_i << endl; }
+    Point() : m_i(0) {}
 
 private:
 
@@ -70,8 +67,5 @@ void main() {
 
     // Change m_i of p to 4
     ChangePrivate( p , 4 );
-
-    // Verification
-    p.PrintPrivate();
 }
 ```
