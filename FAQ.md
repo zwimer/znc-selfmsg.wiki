@@ -1,3 +1,9 @@
+# Table of Contents
+
+- [FAQs](#faqs)
+  * [This won't work with every mod. Why?](#this-wont-work-with-every-mod-why)
+  * [Some mods don't work with this. Why?](#some-mods-dont-work-with-this-why)
+
 # FAQs
 
 ### This won't work with every mod. Why?
