@@ -1,6 +1,6 @@
 # How to modify this module to work with private buffers
 
-When a _stable_ version of ZNC 1.7 is released, the following information can be used to modify this module to use private buffers.
+When a _stable_ version of ZNC 1.7 is released, the following information will be used to modify this module to use private buffers.
 
 The following function will intercept private buffers being sent to the user
 ```c++
@@ -11,7 +11,12 @@ This function can be overridden to do something similar to what the overridden O
 EModRet OnChanBufferStarting( CChan & ch, CClient & cli ) override;
 ```
 
-As you probably noticed, the arguments of the two functions are different so the code cannot be exactly the same. Instead of a CChan we are given a CQuery. The functionality of our module shouldn't change too much since the CQuery also has a CBuffer and similar functions to interact with it. The most drastic change however will be in getting the hostmask. Unfortunately, the CQuery does not provide anyway to find a nick name for the user... At least not publicly. The CQuery has the following private variable:
+As you probably noticed, the arguments of the two functions are different so the code cannot be exactly the same. Instead of a CChan we are given a CQuery. The functionality of our module shouldn't change too much since the CQuery also has a CBuffer and similar functions to interact with it. The most drastic change however will be in getting the hostmask. Currently, the following line is used to get the user's hostmask
+```
+ch.FindNick(cli.GetNick())->GetHostMask();
+```
+
+Unfortunately, the CQuery does not provide anyway to find the user's nick... At least not publicly. The CQuery has the following private variable:
 ```c++
 CIRCNetwork* m_pNetwork;
 ```
@@ -68,4 +73,10 @@ void main() {
     // Change m_i of p to 4
     ChangePrivate( p , 4 );
 }
+```
+
+Once we had done this and have the user's nickname as a CNick, we can simply request the user's hostmask with the GetHostmask function as shown below
+```
+// CNick myNick
+myNick->GetHostMask();
 ```
