@@ -26,7 +26,6 @@ This application is written for znc 1.6.4. Unfortunatly, the functions required 
 ### Compilation
 
 First clone this repository
-Then git clone this repository
 ```bash
 git clone https://github.com/zwimer/znc-selfmsg
 ```
