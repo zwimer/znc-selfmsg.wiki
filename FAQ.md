@@ -6,6 +6,8 @@
 
 # FAQs
 
+### What does this module do?
+
 ### How do I setup and install this module?
 
 Installation and setup instructions can be found in the [setup](https://github.com/zwimer/znc-selfmsg/wiki/Guides,-Information,-and-Help#setup) section of our [Guides, Information, and Help](https://github.com/zwimer/znc-selfmsg/wiki/Guides,-Information,-and-Help) wiki page.
