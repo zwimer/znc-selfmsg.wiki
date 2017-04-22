@@ -22,4 +22,4 @@ This module requires ZNC version 1.6.4 to work.
 
 ### Will this work with private messages?
 
-No, this module, as it is currently, will only work for public channel buffers. However, once a stable version of ZNC 1.7 is released we will change this module to work for private message buffers as well. For more information about this, please click [here](https://github.com/zwimer/znc-selfmsg/wiki/Changes-for-Private-Channels).
+No, this module, as it is currently, will only work for public channel buffers. However, once a stable version of ZNC 1.7 is released we will change this module to work for private message buffers as well. For more information about this, please visit our [Changes for Private Channel](https://github.com/zwimer/znc-selfmsg/wiki/Changes-for-Private-Channels) wiki page.
