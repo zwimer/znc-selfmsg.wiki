@@ -4,11 +4,11 @@ When a _stable_ version of ZNC 1.7 is released, the following information can be
 
 The following function will intercept private buffers being sent to the user
 ```c++
-EModRet OnPrivBufferStarting(CQuery& Query, CClient& Client) override;
+EModRet OnPrivBufferStarting( CQuery & Query, CClient & Client) override;
 ```
 This function can be overridden to do something similar to what the overridden OnChanBufferStarting function (shown below) currently does
 ```c++
-EModRet OnChanBufferStarting( CChan& ch, CClient & cli ) override;
+EModRet OnChanBufferStarting( CChan & ch, CClient & cli ) override;
 ```
 
 As you probably noticed, the arguments of the two functions are different so the code cannot be exactly the same. Instead of a CChan we are given a CQuery. The functionality of our module shouldn't change too much since the CQuery also has a CBuffer and similar functions to interact with it. The most drastic change however will be in getting the hostmask. Unfortunately, the CQuery does not provide anyway to find a nick name for the user... At least not publicly. The CQuery has the following private variable:
