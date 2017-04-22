@@ -8,7 +8,7 @@
 - [Usage](#usage)
 - [Documentation](#documentation)
   * [Build Doxygen files](#build-doxygen-files)
-- [FAQs]
+- [FAQs](https://github.com/zwimer/znc-selfmsg/wiki/FAQ)
   * [FAQ wiki page](https://github.com/zwimer/znc-selfmsg/wiki/FAQ)
 
 ## Disclaimer
