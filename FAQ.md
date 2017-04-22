@@ -1,4 +1,4 @@
-# FAQs
+# FAQ list
 
 - [What does this module do?](#what-does-this-module-do)
 - [This won't work with some mods. Why?](#this-wont-work-with-some-mods-why)
