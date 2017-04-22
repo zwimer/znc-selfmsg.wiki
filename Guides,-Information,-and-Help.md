@@ -6,12 +6,10 @@
   * [How to compile](#compilation)
   * [How to install](#installation)
 - [Usage](#usage)
-  * [Usage example](#usage-example)
 - [Documentation](#documentation)
   * [Build Doxygen files](#build-doxygen-files)
-- [FAQs](#faqs)
-  * [This won't work with every mod. Why?](#this-wont-work-with-every-mod-why)
-  * [Some mods don't work with this. Why?](#some-mods-dont-work-with-this-why)
+- [FAQs]
+  * [FAQ wiki page](https://github.com/zwimer/znc-selfmsg/wiki/FAQ)
 
 ## Disclaimer
 
@@ -20,8 +18,7 @@ This application is written for znc 1.6.4. Unfortunatly, the functions required 
 ## Requirements
 
 1. This module __requires__ znc 1.6.4. 
-2. To build the [documentation](#documentation) for this module, [Doxygen](http://doxygen.org/) 1.8.3 is required.
-  - If you wish to see the documentation without using Doxygen, most of the documentation is build from the comments within SelfMsg.cpp
+2. The [documentation](#documentation) for this module is provided. However, if you wish to build it to build it yourself, [Doxygen](http://doxygen.org/) 1.8.3 is required.
 3. For installation, it is _strongly recommended_ you have znc-buildmod (which you likely have if you built znc from source) unless you wish to compile and link this manually.
 
 ## Setup
@@ -60,13 +57,9 @@ To use this module you must first have znc load it. You can do this easily with 
 ```
 For more information on how to do this, visit the [znc modules wiki](http://wiki.znc.in/Modules).
 
-### Usage example
-
-TODO
-
 ## Documentation
 
-For developers, additional documentation of this class, the helper classes used, and more is provided and can be build via Doxygen. If you do not have Doxygen, click [here](http://doxygen.org/) to get it
+Documentation for this module is already built and provided. Furthermore, it is hosted on the gh-pages provided static website [here](https://zwimer.github.io/znc-selfmsg). If you wish to build your own documentation from source, you may do so via [Doxygen](http://doxygen.org/).
 
 ### Build Doxygen files
 
@@ -79,12 +72,6 @@ From there, simply run the following command
 doxygen Doxyfile
 ```
 
-# FAQs
+## FAQs
 
-### This won't work with every mod. Why?
-
-This module sometimes won't work with other mods. Unfortunately, if another mod is dependent upon the data that this mod alters (the buffer that the user receives and contains *now* their own messages) then it is possible there may be unpredictable results. Unfortunately there is no solution to this other than to disable the mods that this mod is having problems with
-
-### Some mods don't work with this. Why?
-
-This module sometimes won't work with other mods. Unfortunately, if another mod is dependent upon the data that this mod alters (the buffer that the user receives and contains *now* their own messages) then it is possible there may be unpredictable results. Unfortunately there is no solution to this other than to disable the mods that this mod is having problems with
+To visit out FAQ wiki page, click [here](https://github.com/zwimer/znc-selfmsg/wiki/FAQ)
