@@ -5,6 +5,7 @@
 - [Setup](#setup)
   * [How to compile](#compilation)
   * [How to install](#installation)
+  * [Setup video](#setup-video)
 - [Usage](#usage)
 - [Documentation](#documentation)
   * [Build Doxygen files](#build-doxygen-files)
@@ -47,6 +48,8 @@ If this fails because no modules folder exists in ~/.znc, simply create it first
 ```bash
 mkdir ~/.znc/modules
 ```
+
+## Setup video
 
 ![](https://github.com/zwimer/znc-selfmsg/blob/master/ReadMeFiles/Installation.gif)
 
