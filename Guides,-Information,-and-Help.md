@@ -48,6 +48,8 @@ If this fails because no modules folder exists in ~/.znc, simply create it first
 mkdir ~/.znc/modules
 ```
 
+![](https://github.com/zwimer/znc-selfmsg/blob/master/ReadMeFiles/Installation.gif)
+
 ## Usage
 
 To use this module you must first have znc load it. You can do this easily with the znc module [webadmin](http://wiki.znc.in/Webadmin), which is one of the default modules for znc and likely is already installed. You may also do this with the following command from your irc client:
